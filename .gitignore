@@ -1,0 +1,24 @@
+# Broken export leftovers with mixed file types
+/about (1).html
+/contacts (6).html
+/index (2).html
+/prices (3).html
+/services (5).html
+/works (4).html
+
+# Old misplaced files kept locally for reference
+/about.css
+/about.js
+/contacts.css
+/index.js
+/main.css
+/main.js
+/prices.css
+/prices.js
+/services.css
+/works.css
+/works.js
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
